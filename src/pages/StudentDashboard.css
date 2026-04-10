@@ -1,0 +1,135 @@
+/* Re-using base styles from AdminDashboard and adding specifics for student panel */
+
+.student-widgets {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  margin-top: 8px;
+}
+
+.stat-card.indigo { border-left-color: #6366f1; }
+.stat-icon-wrapper.bg-indigo { background-color: #e0e7ff; color: #6366f1; }
+
+.widget-body.p-0 {
+  padding: 0;
+}
+
+/* Data Table */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table th, .data-table td {
+  padding: 16px 24px;
+  text-align: left;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.data-table th {
+  background-color: #f8fafc;
+  font-weight: 500;
+  color: #64748b;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.data-table td {
+  color: #334155;
+  font-size: 0.95rem;
+  vertical-align: middle;
+}
+
+/* Progress bar in table */
+.progress-bar-container {
+  width: 100px;
+  height: 6px;
+  background-color: #e2e8f0;
+  border-radius: 3px;
+  display: inline-block;
+  margin-right: 15px;
+  overflow: hidden;
+  vertical-align: middle;
+}
+
+.progress-bar {
+  height: 100%;
+  border-radius: 3px;
+}
+
+.progress-bar.bg-green { background-color: #22c55e; }
+.progress-bar.bg-orange { background-color: #f59e0b; }
+.progress-bar.bg-blue { background-color: #3b82f6; }
+
+/* Badges */
+.badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.badge-success { background-color: #dcfce7; color: #16a34a; }
+.badge-warning { background-color: #fef3c7; color: #d97706; }
+
+/* Notifications Widget */
+.notifications-widget .widget-body {
+  padding: 16px 24px;
+}
+
+.announcement-item {
+  display: flex;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.announcement-item:last-child {
+  border-bottom: none;
+}
+
+.announcement-icon {
+  height: 40px;
+  width: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.announcement-icon.bg-blue-light { background-color: #eff6ff; color: #3b82f6; }
+.announcement-icon.bg-orange-light { background-color: #fff7ed; color: #f97316; }
+
+.announcement-content h4 {
+  margin: 0 0 6px 0;
+  font-size: 0.95rem;
+  color: #1e293b;
+}
+
+.announcement-content p {
+  margin: 0 0 8px 0;
+  font-size: 0.85rem;
+  color: #64748b;
+  line-height: 1.4;
+}
+
+.announcement-content .time {
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
+
+@media (max-width: 1024px) {
+  .student-widgets {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .data-table {
+    display: block;
+    overflow-x: auto;
+  }
+}
